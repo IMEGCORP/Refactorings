@@ -13,6 +13,7 @@ Candidate C# Test #1:
 Notes to Candidate:
 - You can refactor this file anyway you would like. The only requirement is that the code runs and works as expected.
 - You may use any IDE you are most familiar with (Visual Studio, Jetbrains Rider, or VSCODE etc.).
+- Do not use AI to help
 - You will have up to 1 hour to complete the test.
 
 Candidate Python Test #1:
